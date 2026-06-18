@@ -1,0 +1,314 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Top Channel HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/724349
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Klan TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/592395
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Vizion Plus HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29311
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Syri TV
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714395
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Klan Kosova
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131944
+
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Euronews Kombetare
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/276806
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",ORA News
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714392
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Top News
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29231
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",T7 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107752
+
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",Alsat M
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29274
+
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",ABC News
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131938
+
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",RTSH 1
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29302
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",RTSH 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29303
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",RTSH 3
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29304
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",RTSH 24
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131926
+
+
+#EXTINF:-1 tvg-logo="" group-title="Kombetare",RTSH Plus
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107480
+
+#EXTINF:-1 tvg-id="SuperSport.1.al" tvg-name="Super Sport 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/83178864651.png" group-title="Sport",Super Sport 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84855
+#EXTINF:-1 tvg-id="SuperSport.2.al" tvg-name="Super Sport 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/50949241541.png" group-title="Sport",Super Sport 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84856
+#EXTINF:-1 tvg-id="SuperSport.3.al" tvg-name="AL : Supersport 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/85127432201.png" group-title="Sport",AL : Supersport 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131881
+#EXTINF:-1 tvg-id="SuperSport.4.al" tvg-name="Super Sport 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/40386859031.png" group-title="Sport",Super Sport 4 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84858
+#EXTINF:-1 tvg-id="SuperSport.5.al" tvg-name="Super Sport 5 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/55866084091.png" group-title="Sport",Super Sport 5 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29320
+#EXTINF:-1 tvg-id="SuperSport.6.al" tvg-name="Super Sport 6 FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/57469416741.png" group-title="Sport",Super Sport 6 FHD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107489
+#EXTINF:-1 tvg-id="SuperSport.7.al" tvg-name="Super Sport 7 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/40193438311.png" group-title="Sport",Super Sport 7 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/132065
+#EXTINF:-1 tvg-id="SuperSport.1.al" tvg-name="Super Sport Kosova 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/70148133461.png" group-title="Sport",Super Sport Kosova 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107483
+#EXTINF:-1 tvg-id="SuperSport.2.al" tvg-name="Super Sport Kosova 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/73843125491.png" group-title="Sport",Super Sport Kosova 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107484
+#EXTINF:-1 tvg-id="SuperSport.1.al" tvg-name="Super Sport NEWS HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/71419189281.png" group-title="Sport",Super Sport NEWS HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107749
+#EXTINF:-1 tvg-id="" tvg-name="Sport Kosova 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/73673163321.png" group-title="Sport",Sport Kosova 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107737
+#EXTINF:-1 tvg-id="" tvg-name="Sport Kosova 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/37766426541.png" group-title="Sport",Sport Kosova 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107738
+#EXTINF:-1 tvg-id="" tvg-name="Tring Sport NEWS HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/20025512331.png" group-title="Sport",Tring Sport NEWS HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29242
+#EXTINF:-1 tvg-id="Sport.1.al" tvg-name="Tring Sport 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/50474800931.png" group-title="Sport",Tring Sport 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29240
+#EXTINF:-1 tvg-id="Sport.2.al" tvg-name="Tring Sport 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/58935041501.png" group-title="Sport",Tring Sport 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29241
+#EXTINF:-1 tvg-id="Sport.3.al" tvg-name="Tring Sport 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/73856546921.png" group-title="Sport",Tring Sport 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84861
+#EXTINF:-1 tvg-id="Sport.1.al" tvg-name="ART Sport 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/13255073441.png" group-title="Sport",ART Sport 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29316
+#EXTINF:-1 tvg-id="Sport.2.al" tvg-name="ART Sport 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/19202116431.png" group-title="Sport",ART Sport 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29317
+#EXTINF:-1 tvg-id="Sport.3.al" tvg-name="ART Sport 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/38165550761.png" group-title="Sport",ART Sport 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29318
+#EXTINF:-1 tvg-id="" tvg-name="RTSH Sport HD" tvg-logo="https://curl.pk/img/u/3be02a89116a34ef67a97ddc64f526639422.png" group-title="Sport",RTSH Sport HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29310
+#EXTINF:-1 tvg-id="Sport.1.al" tvg-name="Eurosport 1 HD" tvg-logo="https://i.ibb.co/jvFNhFR/british-eurosport-1.png" group-title="Sport",Eurosport 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29278
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="Eurosport 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/89392564461.png" group-title="Sport",Eurosport 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29197
+#EXTINF:-1 tvg-id="Sport.1.al" tvg-name="Kujtesa Sport 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/13037037421.png" group-title="Sport",Kujtesa Sport 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29275
+#EXTINF:-1 tvg-id="Sport.2.al" tvg-name="Kujtesa Sport 2 HD" tvg-logo="https://curl.pk/img/u/a0fa0fe0936f28d7da8be25392beddfc3887.jpg" group-title="Sport",Kujtesa Sport 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29276
+#EXTINF:-1 tvg-id="Sport.3.al" tvg-name="Kujtesa Sport 3 HD" tvg-logo="https://curl.pk/img/u/745f3b925a80bbb66895daddfda754338394.png" group-title="Sport",Kujtesa Sport 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29277
+#EXTINF:-1 tvg-id="Sport.4.al" tvg-name="Kujtesa Sport 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/56479921921.png" group-title="Sport",Kujtesa Sport 4 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107692
+#EXTINF:-1 tvg-id="Sport.1.al" tvg-name="K Sport 1 HD" tvg-logo="https://curl.pk/img/u/48d46af305cc1ecae99a56a953a1a4514288.png" group-title="Sport",K Sport 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29312
+#EXTINF:-1 tvg-id="Sport.2.al" tvg-name="K Sport 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/49075074421.png" group-title="Sport",K Sport 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107481
+#EXTINF:-1 tvg-id="Sport.3.al" tvg-name="K Sport 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/75202490541.png" group-title="Sport",K Sport 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107495
+#EXTINF:-1 tvg-id="Sport.4.al" tvg-name="K Sport 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/13642294531.png" group-title="Sport",K Sport 4 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107497
+#EXTINF:-1 tvg-id="Sport.3.al" tvg-name="Oversport 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/74915440291.png" group-title="Sport",Oversport 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/607169
+
+#EXTINF:-1 tvg-id="" tvg-name="ALB Thriller HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/91272185491.png" group-title="Filma",ALB Thriller HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107504
+#EXTINF:-1 tvg-id="Kino.1.al" tvg-name="ART KINO 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/11413616611.png" group-title="Filma",ART KINO 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29282
+#EXTINF:-1 tvg-id="Kino.2.al" tvg-name="ART KINO 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/87821154881.png" group-title="Filma",ART KINO 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29283
+#EXTINF:-1 tvg-id="Kino.3.al" tvg-name="ART KINO 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/56781816051.png" group-title="Filma",ART KINO 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29284
+#EXTINF:-1 tvg-id="ON.TV.al" tvg-name="Cinestar Action TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/58919146541.png" group-title="Filma",Cinestar Action TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29253
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="DIGI GOLD 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/85971469751.png" group-title="Filma",DIGI GOLD 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107509
+#EXTINF:-1 tvg-id="Digi.Gold.al" tvg-name="DIGI GOLD 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/99834519611.png" group-title="Filma",DIGI GOLD 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29297
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="DIGI GOLD 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/54077311991.png" group-title="Filma",DIGI GOLD 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107510
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="DIGI GOLD 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/23081505161.png" group-title="Filma",DIGI GOLD 4 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107636
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="GOLD HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/6b85515ac1abe51d0887aef652e551a2.png" group-title="Filma",GOLD HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714387
+#EXTINF:-1 tvg-id="Family.HD.al" tvg-name="Family HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/c34f3c175111026265bd82d0c7b22365.png" group-title="Filma",Family HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714388
+#EXTINF:-1 tvg-id="" tvg-name="Fast&FunBox HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/233065513cbadbf7a39b2553d02e5abc.png" group-title="Filma",Fast&FunBox HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714403
+#EXTINF:-1 tvg-id="" tvg-name="FightBox HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/6424536553b14453cfac5cfbcf967748.png" group-title="Filma",FightBox HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714404
+#EXTINF:-1 tvg-id="" tvg-name="FilmBox Premium HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/ace6cd54c2602128615cba9410f91853.png" group-title="Filma",FilmBox Premium HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714391
+#EXTINF:-1 tvg-id="" tvg-name="FOX Movies" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/79832398066d142c85fddc99c5fdba7e.png" group-title="Filma",FOX Movies
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714389
+#EXTINF:-1 tvg-id="EuroFilm.al" tvg-name="EURO FILM HD" tvg-logo="https://curl.pk/img/u/8986dc3674f72f3ca8e891cb8181dc9c8504.png" group-title="Filma",EURO FILM HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84819
+#EXTINF:-1 tvg-id="Fox.al" tvg-name="FOX Crime HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/82308804071.png" group-title="Filma",FOX Crime HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29214
+#EXTINF:-1 tvg-id="Fox.Life.al" tvg-name="FOX LIFE HD" tvg-logo="http://img-cdn.curl.pk:8880/chimg/8864514314.jpg" group-title="Filma",FOX LIFE HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29215
+#EXTINF:-1 tvg-id="" tvg-name="FOX Movies HD" tvg-logo="http://img-cdn.curl.pk:8880/chimg/9677739710.jpg" group-title="Filma",FOX Movies HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29216
+#EXTINF:-1 tvg-id="Film.Hits.al" tvg-name="FILM HITS HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/72837367881.png" group-title="Filma",FILM HITS HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29203
+#EXTINF:-1 tvg-id="Film.Nje.HD.al" tvg-name="FILM NJE HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/86821824971.png" group-title="Filma",FILM NJE HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29205
+#EXTINF:-1 tvg-id="Film.Dy.HD.al" tvg-name="FILM DY HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/37994566231.png" group-title="Filma",FILM DY HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29202
+#EXTINF:-1 tvg-id="Film.Hits.HD.al" tvg-name="FILM HITS HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/50567785721.png" group-title="Filma",FILM HITS HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107610
+#EXTINF:-1 tvg-id="Film.Thriller.al" tvg-name="FILM Thriller HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/65284994131.png" group-title="Filma",FILM Thriller HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29211
+#EXTINF:-1 tvg-id="Film.Drame.al" tvg-name="FILM Drame HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/68499878261.png" group-title="Filma",FILM Drame HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/136233
+#EXTINF:-1 tvg-id="Film.Aksion.al" tvg-name="FILM Aksion HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/25325021461.png" group-title="Filma",FILM Aksion HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29200
+#EXTINF:-1 tvg-id="Stinet.al" tvg-name="FILM Stinet TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/27048993941.png" group-title="Filma",FILM Stinet TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29201
+#EXTINF:-1 tvg-id="Film.Autor.al" tvg-name="FILM Autor HD" tvg-logo="https://curl.pk/img/u/e99ceff0fa2cce01b03ad02da56766a0325.png" group-title="Filma",FILM Autor HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84785
+#EXTINF:-1 tvg-id="" tvg-name="FILM NJE HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/38688501431.png" group-title="Filma",FILM NJE HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131970
+#EXTINF:-1 tvg-id="Film.Aksion.al" tvg-name="FILM Aksion HD" tvg-logo="https://curl.pk/img/u/5b8f02cb1c0943e1f89ee03b4f1dbba09010.png" group-title="Filma",FILM Aksion HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131957
+#EXTINF:-1 tvg-id="Film.Komedi.al" tvg-name="FILM Komedi HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26165144171.png" group-title="Filma",FILM Komedi HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131966
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="DIGI GOLD 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/74703992971.png" group-title="Filma",DIGI GOLD 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29298
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="DIGI GOLD 4 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/97544994571.png" group-title="Filma",DIGI GOLD 4 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29299
+#EXTINF:-1 tvg-id="" tvg-name="HBO HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/45722412781.png" group-title="Filma",HBO HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107669
+#EXTINF:-1 tvg-id="" tvg-name="HBO 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/56164129791.png" group-title="Filma",HBO 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107671
+#EXTINF:-1 tvg-id="" tvg-name="Jolly HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/42002422591.png" group-title="Filma",Jolly HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29217
+#EXTINF:-1 tvg-id="" tvg-name="Kinema GOLD HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/62048251481.png" group-title="Filma",Kinema GOLD HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522070
+#EXTINF:-1 tvg-id="" tvg-name="KS Filma24 Family HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/81764769951.png" group-title="Filma",KS Filma24 Family HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522065
+#EXTINF:-1 tvg-id="KanalD.Drama.al" tvg-name="Kanal D Drama  HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/36190933981.png" group-title="Filma",Kanal D Drama  HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522066
+#EXTINF:-1 tvg-id="" tvg-name="RTSH FILM HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/23163626031.png" group-title="Filma",RTSH FILM HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131924
+#EXTINF:-1 tvg-id="" tvg-name="SKY MAX HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/70738394401.png" group-title="Filma",SKY MAX HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84844
+#EXTINF:-1 tvg-id="" tvg-name="SKY Komedi HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/17000985121.png" group-title="Filma",SKY Komedi HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84843
+#EXTINF:-1 tvg-id="" tvg-name="SKY Komedi HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/56871841141.png" group-title="Filma",SKY Komedi HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107534
+#EXTINF:-1 tvg-id="" tvg-name="SKY Aksion HD" tvg-logo="https://curl.pk/img/u/34da6d8b1d33dd0958623cc46ed9e8b89073.png" group-title="Filma",SKY Aksion HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107533
+#EXTINF:-1 tvg-id="Tring.Kids.al" tvg-name="Tring 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/46135951051.png" group-title="Filma",Tring 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29232
+#EXTINF:-1 tvg-id="Tring.Action.HD.al" tvg-name="Tring Action HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/41357720441.png" group-title="Filma",Tring Action HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29273
+#EXTINF:-1 tvg-id="Tring.World.al" tvg-name="Tring World HD" tvg-logo="https://curl.pk/img/u/0943e59fd259ba3937e5097718254f855921.jpg" group-title="Filma",Tring World HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/132005
+#EXTINF:-1 tvg-id="Tring.Comedy.al" tvg-name="Tring Comedy HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/15169487721.png" group-title="Filma",Tring Comedy HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29233
+#EXTINF:-1 tvg-id="Tring.Shqip.al" tvg-name="Tring Shqip HD" tvg-logo="https://curl.pk/img/u/5f316cdac8116045b3380077342b13b42132.jpg" group-title="Filma",Tring Shqip HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131977
+#EXTINF:-1 tvg-id="Tring.Action.HD.al" tvg-name="Tring Action HD" tvg-logo="https://curl.pk/img/u/aee1c6f0bd10692fd08bfcd9117f64b24709.png" group-title="Filma",Tring Action HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131994
+#EXTINF:-1 tvg-id="Tring.Fantasy.al" tvg-name="Tring Fantasy HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/74580715121.png" group-title="Filma",Tring Fantasy HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29234
+#EXTINF:-1 tvg-id="Tring.Life.al" tvg-name="Tring LIFE HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/60309920841.png" group-title="Filma",Tring LIFE HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29236
+#EXTINF:-1 tvg-id="Tring.Shqip.al" tvg-name="Tring Shqip HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/25880882191.png" group-title="Filma",Tring Shqip HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29238
+#EXTINF:-1 tvg-id="" tvg-name="Tring Smile HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/46661418561.png" group-title="Filma",Tring Smile HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29239
+#EXTINF:-1 tvg-id="Tring.Super.HD.al" tvg-name="Tring Super HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/15155028601.png" group-title="Filma",Tring Super HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29243
+#EXTINF:-1 tvg-id="Tring.World.al" tvg-name="Tring World HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/80869231611.png" group-title="Filma",Tring World HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29245
+#EXTINF:-1 tvg-id="Tring.Life.al" tvg-name="Tring LIFE HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/83418271381.png" group-title="Filma",Tring LIFE HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131984
+#EXTINF:-1 tvg-id="Tring.Super.HD.al" tvg-name="Tring Super HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/12608969881.png" group-title="Filma",Tring Super HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/131972
+#EXTINF:-1 tvg-id="" tvg-name="Tring 3 PLUS HD" tvg-logo="http://img-cdn.curl.pk:8880/chimg/2226636216.png" group-title="Filma",Tring 3 PLUS HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107811
+#EXTINF:-1 tvg-id="" tvg-name="TELE ONE 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/47081713301.png" group-title="Filma",TELE ONE 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522087
+#EXTINF:-1 tvg-id="" tvg-name="TELE ONE 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/76404621541.png" group-title="Filma",TELE ONE 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522088
+#EXTINF:-1 tvg-id="" tvg-name="TELE ONE 3 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/38700000381.png" group-title="Filma",TELE ONE 3 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522089
+#EXTINF:-1 tvg-id="" tvg-name="TELE ONE 5 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/15051012931.png" group-title="Filma",TELE ONE 5 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522091
+#EXTINF:-1 tvg-id="" tvg-name="AL. TELE ONE 6 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/97976608541.png" group-title="Filma",AL. TELE ONE 6 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522092
+#EXTINF:-1 tvg-id="Tring.Action.HD.al" tvg-name="X Action HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/ac53982d6d88ad9a880a5c5e1c38a8ae.png" group-title="Filma",X Action HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522102
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="X GOLD 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/15849464651.png" group-title="Filma",X GOLD 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29208
+#EXTINF:-1 tvg-id="Gold.HD.al" tvg-name="X GOLD 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/23854128061.png" group-title="Filma",X GOLD 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/522106
+#EXTINF:-1 tvg-id="" tvg-name="X Premium 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/48049537531.png" group-title="Filma",X Premium 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29247
+#EXTINF:-1 tvg-id="" tvg-name="X Premium 2 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/86562598161.png" group-title="Filma",X Premium 2 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29248
+#EXTINF:-1 tvg-id="" tvg-name="Film Max HD" tvg-logo="https://www.equitybulls.com/equitybullsadmin/uploads/MovieMAX%20brand%20-%20Cineline%20India%20Limited.jpg" group-title="Filma",Film Max HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/707977
+#EXTINF:-1 tvg-id="" tvg-name="AL-sky Comedy HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/55070236151.png" group-title="Filma",AL-sky Comedy HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29254
+#EXTINF:-1 tvg-id="" tvg-name="Seriale Turke HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/2a987fc2479505f249133713454b7fe0.png" group-title="Filma",Seriale Turke HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714390
+#EXTINF:-1 tvg-id="Stinet.al" tvg-name="Stinet" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/984dee2c519c758d80cf4438dee84aba.png" group-title="Filma",Stinet
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714384
+
+#EXTINF:-1 tvg-id="" tvg-name="Explorer Natyra HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/38436400491.png" group-title="Dokumentare",Explorer Natyra HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84823
+#EXTINF:-1 tvg-id="EXP.Natyra.al" tvg-name="EXP Natyra HD" tvg-logo="https://curl.pk/img/u/52470940b4cea225657f5de629eae449950.jpg" group-title="Dokumentare",EXP Natyra HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29281
+#EXTINF:-1 tvg-id="" tvg-name="Explorer Shkence HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/07f7f54bb06de982405c06c106718c7e.png" group-title="Dokumentare",Explorer Shkence HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/688043
+#EXTINF:-1 tvg-id="Tring.History.al" tvg-name="Tring History HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/22842162611.png" group-title="Dokumentare",Tring History HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29235
+#EXTINF:-1 tvg-id="Tring.Planet.al" tvg-name="Tring Planet HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/80808020841.png" group-title="Dokumentare",Tring Planet HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29237
+#EXTINF:-1 tvg-id="Tring.Planet.al" tvg-name="Tring Planet HD" tvg-logo="https://curl.pk/img/u/b86e49ddd354fa5a1638ee40c98227bc5230.jpg" group-title="Dokumentare",Tring Planet HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/132000
+#EXTINF:-1 tvg-id="Animal.Planet.HD.al" tvg-name="Animal Planet HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/98cd9eda1fb8b6d81bf68d9ed9666746.png" group-title="Dokumentare",Animal Planet HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714398
+#EXTINF:-1 tvg-id="Discovery.Channel.al" tvg-name="Discovery Channel" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/ab1a2fd7150be3b0eff0f6a9145ef619.png" group-title="Dokumentare",Discovery Channel
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714399
+#EXTINF:-1 tvg-id="Doku.1.al" tvg-name="ART DOKU 1 HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/26057384871.png" group-title="Dokumentare",ART DOKU 1 HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107620
+#EXTINF:-1 tvg-id="" tvg-name="DocuBox HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/ed71c4bb6d6c404b02c439b9b388f96b.png" group-title="Dokumentare",DocuBox HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714402
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="Discovery Science FHD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/77273382541.png" group-title="Dokumentare",Discovery Science FHD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/136508
+#EXTINF:-1 tvg-id="National.Geographic.al" tvg-name="National Geographic HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/60217718481.png" group-title="Dokumentare",National Geographic HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107527
+#EXTINF:-1 tvg-id="" tvg-name="SKY History HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/25418640601.png" group-title="Dokumentare",SKY History HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107733
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="Travel Channel HD" tvg-logo="http://img-cdn.curl.pk:8880/chimg/4355819591.png" group-title="Dokumentare",Travel Channel HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107755
+
+#EXTINF:-1 tvg-id="Baby.TV.al" tvg-name="BABY TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/47566978541.png" group-title="Femije",BABY TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84812
+#EXTINF:-1 tvg-id="Bang.Bang.al" tvg-name="BANG BANG HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/20194647121.png" group-title="Femije",BANG BANG HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/136230
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network HD" tvg-logo="http://img-cdn.curl.pk:8880/chimg/1551742665.png" group-title="Femije",Cartoon Network HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107628
+#EXTINF:-1 tvg-id="Cufo.TV.al" tvg-name="CUFO TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/85299428171.png" group-title="Femije",CUFO TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29196
+#EXTINF:-1 tvg-id="" tvg-name="Disney Channel HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/42901598781.png" group-title="Femije",Disney Channel HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107639
+#EXTINF:-1 tvg-id="" tvg-name="Disney Junior HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/98817203471.png" group-title="Femije",Disney Junior HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107640
+#EXTINF:-1 tvg-id="" tvg-name="Disney XD HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/66881997561.png" group-title="Femije",Disney XD HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107641
+#EXTINF:-1 tvg-id="" tvg-name="DUCK TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/48542435591.png" group-title="Femije",DUCK TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/107643
+#EXTINF:-1 tvg-id="Junior.TV.al" tvg-name="Junior TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/50689904111.png" group-title="Femije",Junior TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84826
+#EXTINF:-1 tvg-id="" tvg-name="NICK JR HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/72363508061.png" group-title="Femije",NICK JR HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/136513
+#EXTINF:-1 tvg-id="" tvg-name="AL | Nick Jr" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/1f3429b338bf1b32c70d27add3bca4da.png" group-title="Femije",AL | Nick Jr
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714385
+#EXTINF:-1 tvg-id="" tvg-name="Panorama TV" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon_api/bb12ae04a7507fce17e4f1db93f62b8d.png" group-title="Femije",Panorama TV
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/714397
+#EXTINF:-1 tvg-id="" tvg-name="NICK Toons HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/95071814851.png" group-title="Femije",NICK Toons HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/136514
+#EXTINF:-1 tvg-id="21.Junior.al" tvg-name="RTV 21 Junior HD" tvg-logo="" group-title="Femije",RTV 21 Junior HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/84775
+#EXTINF:-1 tvg-id="" tvg-name="RTSH Femiji TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/93773980401.png" group-title="Femije",RTSH Femiji TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29271
+#EXTINF:-1 tvg-id="Sofia.al" tvg-name="Sofia HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/70261291381.png" group-title="Femije",Sofia HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29270
+#EXTINF:-1 tvg-id="Tring.Tring.al" tvg-name="Tring Tring TV HD" tvg-logo="http://img-cdn.curl.pk:8880/channels_icon/33136275151.png" group-title="Femije",Tring Tring TV HD
+http://shosttv.top:8880/6bd39bb1/6aa73fd9/29244
+
